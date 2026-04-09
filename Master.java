@@ -6,6 +6,8 @@ public class Master {
 		// TODO Auto-generated method stub
 		
 		System.out.println("Hello world");
+		
+		System.out.println("SECOND CHANGE");
 
 	}
 
